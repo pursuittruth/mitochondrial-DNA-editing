@@ -1,0 +1,11 @@
+cell_id,heteroplasmy_fraction,group
+1,0.48,Uniform
+2,0.53,Uniform
+3,0.46,Uniform
+4,0.51,Uniform
+5,0.49,Uniform
+6,0.00,Bimodal
+7,1.00,Bimodal
+8,0.00,Bimodal
+9,1.00,Bimodal
+10,0.00,Bimodal
