@@ -1,0 +1,21 @@
+# Python files
+*.pyc
+__pycache__/
+.env/
+.venv/
+.ipynb_checkpoints/
+
+# Data files
+data/
+*.csv
+
+# Virtual environment directories
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
